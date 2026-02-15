@@ -2,6 +2,9 @@
 
 A premium AI SaaS application featuring a commercial landing page and a ChatGPT-style interface powered by NVIDIA NIM APIs (Kimi k2.5 model).
 
+<img width="1919" height="876" alt="image" src="https://github.com/user-attachments/assets/bc7b4ccb-1fd2-45fb-bbc6-1c7ba6b623b5" />
+
+
 ## 🚀 Features
 
 - **Commercial Landing Page**: Modern, animated, and responsive.
